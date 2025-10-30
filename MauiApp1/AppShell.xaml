@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MauiApp1.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MauiApp1"
+    Title="Personal Hub"
+    Shell.FlyoutBehavior="Flyout">
+
+    <!--
+        React Navigation Equivalent: This is like setting up a TabNavigator + DrawerNavigator
+        TabBar = Bottom Tab Navigation
+        FlyoutItem = Side Drawer Menu Item
+    -->
+
+    <Shell.FlyoutHeader>
+        <Grid BackgroundColor="{StaticResource Primary}" HeightRequest="150" Padding="20">
+            <VerticalStackLayout VerticalOptions="Center">
+                <Label Text="Personal Hub" 
+                       FontSize="24" 
+                       FontAttributes="Bold" 
+                       TextColor="White"/>
+                <Label Text="Your Learning Companion" 
+                       FontSize="14" 
+                       TextColor="White"
+                       Opacity="0.8"/>
+            </VerticalStackLayout>
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <!-- Main Tab Bar Navigation (Bottom Tabs) -->
+    <TabBar>
+        <!-- Tasks Tab - Will be implemented in Phase 1 -->
+        <Tab Title="Tasks" Icon="dotnet_bot.png">
+            <ShellContent Title="Tasks" ContentTemplate="{DataTemplate local:PlaceholderPage}" />
+        </Tab>
+
+        <!-- Notes Tab - Will be implemented in Phase 2 -->
+        <Tab Title="Notes" Icon="dotnet_bot.png">
+            <ShellContent Title="Notes" ContentTemplate="{DataTemplate local:PlaceholderPage}" />
+        </Tab>
+
+        <!-- Weather Tab - Will be implemented in Phase 3 -->
+        <Tab Title="Weather" Icon="dotnet_bot.png">
+            <ShellContent Title="Weather" ContentTemplate="{DataTemplate local:PlaceholderPage}" />
+        </Tab>
+
+        <!-- Settings Tab - Will be implemented in Phase 4 -->
+        <Tab Title="Settings" Icon="dotnet_bot.png">
+            <ShellContent Title="Settings" ContentTemplate="{DataTemplate local:PlaceholderPage}" />
+        </Tab>
+    </TabBar>
+
+    <!-- Flyout Menu Items (Side Drawer) -->
+    
+    <!-- Voice Memos - Will be implemented in Phase 5 -->
+    <FlyoutItem Title="Voice Memos" Icon="dotnet_bot.png">
+        <ShellContent ContentTemplate="{DataTemplate local:PlaceholderPage}" />
+    </FlyoutItem>
+
+    <!-- Dashboard - Will be implemented in Phase 6 -->
+    <FlyoutItem Title="Dashboard" Icon="dotnet_bot.png">
+        <ShellContent ContentTemplate="{DataTemplate local:PlaceholderPage}" />
+    </FlyoutItem>
+
+</Shell>
